@@ -4,13 +4,13 @@ Welcome to the M3 wiki!
 
 Pseudo-codi
 
-code.org
+practice at code.org
 
 ***
 
 **Martes 25 Enero**
 
-_Java script_ in https://playcode.io/
+_Java script_ practice at https://playcode.io/
 
 for (var count =0; count < 10; count++) {
   if(count%2==0){
