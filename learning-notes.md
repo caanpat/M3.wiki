@@ -18,13 +18,13 @@ _Java script_ practice at playcode.io/
 ***
 
 
-`for (var count =0; count < 10; count++) {
-  if(count%2==0){
-    console.log(count+"par");
-  }else{
-    console.log(count+"impar");
-  }
-}`
+`for (var count =0; count < 10; count++) {`
+  `if(count%2==0){`
+    `console.log(count+"par");`
+  `}else{`
+    `console.log(count+"impar");`
+  `}`
+`}`
 
 
 
@@ -51,7 +51,7 @@ _Java script_ practice at playcode.io/
 
 contar del 0-100 => dividir % 2 => si es par +1 / si es impar +1 => variable 1 +1 => vuelve a empezar
 
-if (i%2!=0)
-numImpares = numImpares+1;
+`if (i%2!=0)`
+`numImpares = numImpares+1;`
 
 ***
