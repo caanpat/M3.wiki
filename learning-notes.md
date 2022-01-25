@@ -42,5 +42,7 @@ for(var i=0;i<100;i++){
 } console.log ("hay " + numPares +" números pares")
 console.log ("hay "+ numImpares+ " números impares");
 
+contar del 0-100 => dividir % 2 => si es par +1 / si es impar +1 => variable 1 +1 => vuelve a empezar
+
 
 ***
