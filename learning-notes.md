@@ -25,3 +25,20 @@ var alumnesMax = 100
 for( var j=0;j< alumnesMax;j++) {
   console.log(j);
 }
+
+
+***
+var numPares=0;
+var numImpares=0;
+
+for(var i=0;i<100;i++){
+  if (i%2==0){
+    numPares= numPares+1;
+  }else{
+    numImpares = numImpares+1;
+  }
+} console.log ("hay " + numPares +" números pares")
+console.log ("hay "+ numImpares+ " números impares");
+
+
+***
