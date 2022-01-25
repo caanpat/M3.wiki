@@ -6,6 +6,8 @@ Pseudo-codi
 
 code.org
 
+***
+
 
 for (var count =0; count < 10; count++) {
   if(count%2==0){
@@ -14,6 +16,11 @@ for (var count =0; count < 10; count++) {
     console.log(count+"impar");
   }
 }
+
+
+
+***
+
 var alumnesMax = 100
 for( var j=0;j< alumnesMax;j++) {
   console.log(j);
