@@ -10,6 +10,7 @@ code.org
 
 **Martes 25 Enero**
 
+_Java script_
 
 for (var count =0; count < 10; count++) {
   if(count%2==0){
