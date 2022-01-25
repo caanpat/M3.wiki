@@ -12,38 +12,46 @@ practice at code.org
 
 _Java script_ practice at playcode.io/
 
-for (var count =0; count < 10; count++) {
+
+`for ( var count =0; count <10; count ++);`
+
+***
+
+
+`for (var count =0; count < 10; count++) {
   if(count%2==0){
     console.log(count+"par");
   }else{
     console.log(count+"impar");
   }
-}
+}`
 
 
 
 ***
 
-var alumnesMax = 100
-for( var j=0;j< alumnesMax;j++) {
-  console.log(j);
-}
-
+`var alumnesMax = 100`
+`for( var j=0;j< alumnesMax;j++) {`
+  `console.log(j);`
+`}`
 
 ***
-var numPares=0;
-var numImpares=0;
 
-for(var i=0;i<100;i++){
-  if (i%2==0){
-    numPares= numPares+1;
-  }else{
-    numImpares = numImpares+1;
-  }
-} console.log ("hay " + numPares +" números pares")
-console.log ("hay "+ numImpares+ " números impares");
+`var numPares=0;`
+`var numImpares=0;`
+
+`for(var i=0;i<100;i++){`
+  `if (i%2==0){`
+    `numPares= numPares+1;`
+  `}else{`
+    `numImpares = numImpares+1;`
+  `}`
+`} console.log ("hay " + numPares +" números pares")`
+`console.log ("hay "+ numImpares+ " números impares");`
 
 contar del 0-100 => dividir % 2 => si es par +1 / si es impar +1 => variable 1 +1 => vuelve a empezar
 
+if (i%2!=0)
+numImpares = numImpares+1;
 
 ***
