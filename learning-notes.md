@@ -55,3 +55,20 @@ contar del 0-100 => dividir % 2 => si es par +1 / si es impar +1 => variable 1 +
 `numImpares = numImpares+1;`
 
 ***
+hacer pirämide
+
+`var texto= "a";`
+`var i= 0;`
+
+`for (;i<20; i++){`
+  `console.log (texto);`
+  `texto=texto+ "a";`
+`}`
+
+
+***
+`var texto= "hola";`
+`console.log(texto);`
+`texto=texto.slice(0,-1);`
+`console.log(texto);`
+`x 2 etc`
