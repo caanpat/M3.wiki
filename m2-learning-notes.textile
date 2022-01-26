@@ -1,4 +1,5 @@
-**PHP**
+<title>**PHP** <title>
+<body>
 http://albertvila.cat/php_mysql/00.php
 https://paiza.io
 
@@ -6,7 +7,7 @@ El PHP no es compila, s'interpreta, es deixa al servidor web. El client ho llege
 
 ***
 Variables
-Sempre comencen per **$**. Espai important després de **ECHO**. Al final de cada instrucció **;**
+Sempre comencen per $. Espai important després de ECHO. Al final de cada instrucció ;
 
 <?php
 $text1="Hola!";
@@ -55,3 +56,70 @@ $pi=$p*(1+$i/100);
 echo "El preu net és de $p €, i amb el $i % d'IVA, són $pi €.";
 ?>
 
+L'operador IF
+
+
+    if (condició){
+    instruccions_a;
+    }else{
+    instruccions_b;
+    }
+
+<?php
+$a="Patricia";
+$b="D";
+if ($b=="H"){
+    $saluda="Benvingut, ";
+}else{
+    $saluda="Benvinguda, ";
+}
+echo $saluda.$a."!";
+?>
+
+== 	Igual que
+=== 	Igual i del mateix tipus que
+!= 	No igual que
+!== 	No igual (o igual però de diferent tipus) que
+> 	Més gran que
+< 	Més petit que
+>= 	Més gran o igual que
+<= 	Més petit o igual que
+
+
+***
+
+
+    <?php
+    $a=$_POST['edat'];
+    if ($a>="18"){ // Comparació del valor introduït amb 18
+    echo "Ets major d'edat."; // Resultat afirmatiu
+    }else{
+    echo "Encara no ets major d'edat."; // Resultat negatiu
+    }
+    ?>
+ELSEIF
+
+
+    if (condició_1){
+    instruccions_1;
+    }elseif(condició_2){
+    instruccions_2;
+    }else{
+    instruccions_3;
+    }
+Operadors lògics
+
+&& 	I també ( que se cumplan ambas condiciones)
+||      O ( que se cumpla una de las dos condiciones)
+
+<?php
+    $a=110;
+    if (($a>="96") && ($a<="130")){ // Discriminació d'encerts i errors. si es núm entre ?? i ??
+    echo "<h1 style='text-align: center; font-size: 40px; color: olive'>Felicitats, has encertat!</h1>"; // Missatge en cas d'encert (amb especificacions d'estil)
+    }else{
+    echo "<h1 style='text-align: center; font-size: 40px; color: red'>Llàstima, no has encertat!</h1>"; // Missatge en cas d'error (amb especificacions d'estil)
+    }
+    ?>
+
+   
+<body>
