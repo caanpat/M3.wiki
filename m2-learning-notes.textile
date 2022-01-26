@@ -87,9 +87,7 @@ echo $saluda.$a."!";
 
 
 ***
-
-
-    <?php
+<?php
     $a=$_POST['edat'];
     if ($a>="18"){ // Comparació del valor introduït amb 18
     echo "Ets major d'edat."; // Resultat afirmatiu
@@ -126,6 +124,42 @@ dades que es poden agrupar per afinitat temàtica. es dipositen en una sola vari
 
 Vectors simples
 
-En el cas dels vectors simples o de clau numèrica, les claus són índexs numèrics, és a dir, nombres enters correlatius; el primer és sempre el 0.
+En el cas dels vectors simples o de clau numèrica, les claus són índexs numèrics, és a dir, nombres enters correlatius; el primer és sempre el 0 (array sense claus)
+
+ <?php
+    $nom_de_mes = array("de gener", "de febrer", "de març", "d'abril", "de maig", "de juny", "de juliol", "d'agost", "de setembre", "d'octubre", "de novembre", "de desembre"); // Declaració del vector
+    $d=2;
+    $m=10;
+    $a=1995;
+    $num_mes=$m-1; // El primer terme del vector és 0 !
+    $nm=$nom_de_mes[$num_mes]; // Obtenció del valor del terme corresponent
+    echo $d . " " . $nm . " de " . $a . ".";
+    echo $nom_de_mes [10]
+    ?>
+Si volem asociar nosaltres el valor dels termes
+<?php
+    $ma = array(
+    "Li" => "3",
+    "Na" => "11",
+    "K" => "19",
+    "Rb" => "37",
+    "Cs" => "55",
+    "Fr" => "87"
+    );
+    echo $ma["K"];
+    ?>
+
+<?php
+   $dia_setmana= array ("dilluns","dimarts","dimercres","dijous","divendres","dissabte","diumenge");
+   $dia=4;
+   $num_dia= $dia-1;
+   $ds=$dia_setmana[$num_dia];
+   echo $num_dia;
+   
+   
+   $dia_set= array (1=>"dilluns", 2=>"dimarts",3=>"dimecres",4=>"dijous");
+   echo $dia_set [3]
+   ?>
+    
 
 <body>
