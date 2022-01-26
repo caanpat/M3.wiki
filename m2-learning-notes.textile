@@ -1,11 +1,12 @@
 **PHP**
 http://albertvila.cat/php_mysql/00.php
+https://paiza.io
 
 El PHP no es compila, s'interpreta, es deixa al servidor web. El client ho llegeix tot en html ( fet amb java script o php). Si està fet amb Javascript, la pàgina usualment no recarrrega per donar nova info, fixe (? no sempre es així, pero el codi font es al navegador del client). Si està fet amb PHP, al introduir nova informació, torna al servidor, recarrega i mostra la nova info. (La codificació PHP es transforma en codi HTML, en text (i en CSS i en referències a elements inserits, si cal). El document així interpretat és enviat al client, i aquest l'interpreta com si fos un document HTML ordinari.). Els documents PHP tenen la terminació '.php'.
 
 ***
 Variables
-Sempre comencen per $
+Sempre comencen per **$**. Espai important després de **ECHO**. Al final de cada instrucció **;**
 
 `<?php`
 `$text1="Hola!";`
@@ -32,4 +33,24 @@ Expresions: format per una variable i un operador
 `$b=$a+12;`
 `echo $b;`
 `?>`
+> <?php
+$a=4;
+$a= 3*$a;
+echo $a;
+?>
+
+El signe de concatenació (.) , separació.
+
+    echo $a . $b . $c;
+
+    echo "Bon dia,!" . $nom;
+
+Si un echo només conté literals i variables, podem encloure el conjunt entre cometes i prescindir del signe de concatenació:
+
+<?php
+$p=123;
+$i=30;
+$pi=$p*(1+$i/100);
+echo "El preu net és de $p €, i amb el $i % d'IVA, són $pi €.";
+?>
 
