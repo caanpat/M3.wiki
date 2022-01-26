@@ -8,7 +8,6 @@ Variables
 Sempre comencen per $
 
 `<?php`
-`// Your code here!`
 `$text1="Hola!";`
 `$text2= "Maria";`
 `echo $text1.$text2;`
@@ -17,7 +16,6 @@ Sempre comencen per $
 espacio entre variables:
 
 `<?php`
-`// Your code here!`
 `$text1="Hola!<br>";`
 `$text2= "Maria";`
 `echo $text1.$text2;`
@@ -30,7 +28,6 @@ espacio entre variables:
 Expresions: format per una variable i un operador
 
 `<?php`
-`// Your code here!`
 `$a=4;`
 `$b=$a+12;`
 `echo $b;`
