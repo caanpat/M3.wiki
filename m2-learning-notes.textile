@@ -121,5 +121,11 @@ Operadors lògics
     }
     ?>
 
-   
+   VECTORS
+dades que es poden agrupar per afinitat temàtica. es dipositen en una sola variable conjunta, anomenada vector, composta de diversos termes, portadors cada un d'una clau i d'un valor.
+
+Vectors simples
+
+En el cas dels vectors simples o de clau numèrica, les claus són índexs numèrics, és a dir, nombres enters correlatius; el primer és sempre el 0.
+
 <body>
