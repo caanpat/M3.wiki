@@ -8,19 +8,19 @@ El PHP no es compila, s'interpreta, es deixa al servidor web. El client ho llege
 Variables
 Sempre comencen per **$**. Espai important després de **ECHO**. Al final de cada instrucció **;**
 
-`<?php`
-`$text1="Hola!";`
-`$text2= "Maria";`
-`echo $text1.$text2;`
-`?>`
+<?php
+$text1="Hola!";
+$text2= "Maria";
+echo $text1.$text2;
+?>
 
 espacio entre variables:
 
-`<?php`
-`$text1="Hola!<br>";`
-`$text2= "Maria";`
-`echo $text1.$text2;`
-`?>`
+<?php
+$text1="Hola!<br>";
+$text2= "Maria";
+echo $text1.$text2;
+?>
 
 (en html, para el cliente, el <br> no aparece)
 ***
@@ -28,12 +28,13 @@ espacio entre variables:
 
 Expresions: format per una variable i un operador
 
-`<?php`
-`$a=4;`
-`$b=$a+12;`
-`echo $b;`
-`?>`
-> <?php
+<?php
+$a=4;
+$b=$a+12;
+echo $b;
+?>
+
+<?php
 $a=4;
 $a= 3*$a;
 echo $a;
