@@ -113,9 +113,9 @@ Operadors lògics
 <?php
     $a=110;
     if (($a>="96") && ($a<="130")){ // Discriminació d'encerts i errors. si es núm entre ?? i ??
-    echo "<h1 style='text-align: center; font-size: 40px; color: olive'>Felicitats, has encertat!</h1>"; // Missatge en cas d'encert (amb especificacions d'estil)
+    echo "<h.1 style='text-align: center; font-size: 40px; color: olive'>Felicitats, has encertat!</h1>"; // Missatge en cas d'encert (amb especificacions d'estil)
     }else{
-    echo "<h1 style='text-align: center; font-size: 40px; color: red'>Llàstima, no has encertat!</h1>"; // Missatge en cas d'error (amb especificacions d'estil)
+    echo "<h.1 style='text-align: center; font-size: 40px; color: red'>Llàstima, no has encertat!</h1>"; // Missatge en cas d'error (amb especificacions d'estil)
     }
     ?>
 
