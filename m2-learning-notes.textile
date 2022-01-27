@@ -161,5 +161,7 @@ Si volem asociar nosaltres el valor dels termes
    echo $dia_set [3]
    ?>
     
+Hiperlink amb html <a href= "exercici1.php">  · Exercici 1 </a><br>
+
 
 <body>
