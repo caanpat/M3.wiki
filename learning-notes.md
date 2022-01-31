@@ -72,3 +72,22 @@ hacer pirämide
 `texto=texto.slice(0,-1);`
 `console.log(texto);`
 `x 2 etc`
+***
+ARRAY <br>
+`var frutas =[];`
+`var frutas= ['a','b','c'];`
+
+iterar un array : `var frutas = ['a','b','c'];
+for (var i= 0; i<3; i++){
+    console.log (frutas [i]);
+} `
+
+
+***
+
+`var frutas=['1','2','3'];
+var max= frutas.length
+for(var i=0;i< max;i++){
+    frutas.pop();
+}
+console.log(frutas);`
