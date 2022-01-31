@@ -85,9 +85,39 @@ for (var i= 0; i<3; i++){
 
 ***
 
+
 `var frutas=['1','2','3'];
 var max= frutas.length
 for(var i=0;i< max;i++){
     frutas.pop();
 }
 console.log(frutas);`
+
+
+***
+
+`for (var i=0;i<10;i++){
+    console.log(i);
+    if (i==4){
+        break;
+    }
+}
+
+***
+`var nums=['1','2','3','4','5','6','7','8','9','10'];
+var i=0;
+while (i<10{
+    console.log(i);
+    i++;
+    if(i==5){break;}`
+***
+`var nums=['1','2','3','4','5','6','7','8','9','10'];
+var i=0;
+var max=nums.length;
+while (i<max){
+    console.log(nums[i]);
+     if(nums[i]==4){
+         console.log('encontrado');
+         break;
+     } i++
+}`
