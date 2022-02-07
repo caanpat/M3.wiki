@@ -122,16 +122,16 @@ while (i<max){
      } i++
 }`
 ***
-`var nums = [10,8,50,40,35,1];
-var pares=[];
-var impares=[];
-var max= nums.length;
+`var nums = [10,8,50,40,35,1];`
+`var pares=[];`
+`var impares=[];`
+`var max= nums.length;`
 
-for(var i=0;i<max; i++){
-    if(i%2==0){
-        pares.push(nums[i])
-    }else{
-        impares.push(nums[i])
-    }
-} console.log(pares);
-console.log(impares);`
+`for(var i=0;i<max; i++){`
+    `if(i%2==0){`
+        `pares.push(nums[i])`
+    `}else{`
+        `impares.push(nums[i])`
+    `}`
+`} console.log(pares);`
+`console.log(impares);`
