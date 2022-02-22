@@ -50,19 +50,21 @@ if (i%2!=0)
 numImpares = numImpares+1;
 ```
 
-***
-hacer pirämide
+````javascript
+//hacer pirámide/triángulo de'a's
 
-`var texto= "a";`
-`var i= 0;`
+var texto= "a";
+var i= 0;
 
-`for (;i<20; i++){`
-  `console.log (texto);`
-  `texto=texto+ "a";`
-`}`
+for (;i<20; i++){
+  console.log (texto);
+  texto=texto+ "a";
+}
+```
+
+```javascript
 
 
-***
 `var texto= "hola";`
 `console.log(texto);`
 `texto=texto.slice(0,-1);`
