@@ -103,15 +103,18 @@ for (var i=0;i<10;i++){
     }
 }
 ```
-***
-`var nums=['1','2','3','4','5','6','7','8','9','10'];
+```javascript
+// creamos array, recorremos array y si se cumple la condición paramos
+var nums=['1','2','3','4','5','6','7','8','9','10'];
 var i=0;
 while (i<10{
     console.log(i);
     i++;
-    if(i==5){break;}`
-***
-`var nums=['1','2','3','4','5','6','7','8','9','10'];
+    if(i==5){break;}
+```
+```javascript
+//creamos array, recorremos array y si se cumple la condición , hacemos lo que dice y paramos
+var nums=['1','2','3','4','5','6','7','8','9','10'];
 var i=0;
 var max=nums.length;
 while (i<max){
@@ -120,18 +123,21 @@ while (i<max){
          console.log('encontrado');
          break;
      } i++
-}`
-***
-`var nums = [10,8,50,40,35,1];`
-`var pares=[];`
-`var impares=[];`
-`var max= nums.length;`
+}
+```
+```javascript
+// tenemos una variable y a partir de este creamos dos arrays , uno para pares y otro para impares
+var nums = [10,8,50,40,35,1];
+var pares=[];
+var impares=[];
+var max= nums.length;
 
-`for(var i=0;i<max; i++){`
-    `if(i%2==0){`
-        `pares.push(nums[i])`
-    `}else{`
-        `impares.push(nums[i])`
-    `}`
-`} console.log(pares);`
-`console.log(impares);`
+for(var i=0;i<max; i++){
+    if(i%2==0){
+        pares.push(nums[i])
+    }else{
+        impares.push(nums[i])
+    }
+} console.log(pares);
+console.log(impares);
+```
