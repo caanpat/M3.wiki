@@ -50,7 +50,7 @@ if (i%2!=0)
 numImpares = numImpares+1;
 ```
 
-````javascript
+```javascript
 //hacer pirámide/triángulo de'a's
 
 var texto= "a";
@@ -63,22 +63,27 @@ for (;i<20; i++){
 ```
 
 ```javascript
+//acortar carácteres
+
+var texto= "hola";
+console.log(texto);
+texto=texto.slice(0,-1);
+console.log(texto);
+// x 2 etc
+```
+```javascript
+
+//crear un ARRAY 
+var frutas =[];
+var frutas= ['a','b','c'];
 
 
-`var texto= "hola";`
-`console.log(texto);`
-`texto=texto.slice(0,-1);`
-`console.log(texto);`
-`x 2 etc`
-***
-ARRAY <br>
-`var frutas =[];`
-`var frutas= ['a','b','c'];`
-
-iterar un array : `var frutas = ['a','b','c'];
+//iterar un array : 
+var frutas = ['a','b','c'];
 for (var i= 0; i<3; i++){
     console.log (frutas [i]);
-} `
+} 
+```
 
 
 ***
