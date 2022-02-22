@@ -9,11 +9,11 @@ El PHP no es compila, s'interpreta, es deixa al servidor web. El client ho llege
 Variables
 Sempre comencen per $. Espai important després de ECHO. Al final de cada instrucció ;
 
-<?php
+<pre><code><?php
 $text1="Hola!";
 $text2= "Maria";
 echo $text1.$text2;
-?>
+?></code></pre>
 
 espacio entre variables:
 
