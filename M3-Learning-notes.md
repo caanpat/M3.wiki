@@ -1,30 +1,28 @@
-Welcome to the M3 wiki!
+###### Pseudo-codi (Lunes 24 Enero)
 
-**Lunes 24 Enero**
-
-Pseudo-codi
-
-practice at code.org
-
-***
-
-**Martes 25 Enero**
-
-_Java script_ practice at playcode.io/
+práctica en code.org
 
 
-`for ( var count =0; count <10; count ++);`
+###### Práctica(Martes 25 Enero)
 
-***
+_Java script_ en playcode.io/
 
+#### Ejercicios
 
-`for (var count =0; count < 10; count++) {`
-  `if(count%2==0){`
-    `console.log(count+"par");`
-  `}else{`
-    `console.log(count+"impar");`
-  `}`
-`}`
+```javascript
+//recorrer del 1 al 10 
+for ( var count =0; count <10; count ++);
+```
+```javascript
+//recorrer con el índice de 0 a 10 y añadir si es número par o impar
+ for (var count =0; count < 10; count++) {
+  if(count%2==0){
+    console.log(count+"par");
+  }else{
+    console.log(count+"impar");
+  }
+}
+```
 
 
 
