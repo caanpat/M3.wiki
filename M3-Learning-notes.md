@@ -1,11 +1,11 @@
 ###### Pseudo-codi (Lunes 24 Enero)
 
-práctica en code.org
+práctica en [Code](code.org)
 
 
 ###### Práctica(Martes 25 Enero)
 
-_Java script_ en playcode.io/
+_Java script_ en [Playcode](playcode.io)
 
 #### Ejercicios
 
@@ -23,34 +23,32 @@ for ( var count =0; count <10; count ++);
   }
 }
 ```
+```javascript
+//recorrer, pero ponemos cantidad máxima dentro de una variable
+var alumnesMax = 100
+for( var j=0;j< alumnesMax;j++) {
+  console.log(j);
+}
+```
+```javascript
+//contar del 0-100 => dividir % 2 => si es par +1 / si es impar +1 => variable 1 +1 => vuelve a empezar
+var numPares=0;
+var numImpares=0;
 
+for(var i=0;i<100;i++){
+  if (i%2==0){
+    numPares= numPares+1;
+  }else{
+    numImpares = numImpares+1;
+  }
+} console.log ("hay " + numPares +" números pares")
+console.log ("hay "+ numImpares+ " números impares");
 
+// otra forma de declarar los impares
 
-***
-
-`var alumnesMax = 100`
-`for( var j=0;j< alumnesMax;j++) {`
-  `console.log(j);`
-`}`
-
-***
-
-`var numPares=0;`
-`var numImpares=0;`
-
-`for(var i=0;i<100;i++){`
-  `if (i%2==0){`
-    `numPares= numPares+1;`
-  `}else{`
-    `numImpares = numImpares+1;`
-  `}`
-`} console.log ("hay " + numPares +" números pares")`
-`console.log ("hay "+ numImpares+ " números impares");`
-
-contar del 0-100 => dividir % 2 => si es par +1 / si es impar +1 => variable 1 +1 => vuelve a empezar
-
-`if (i%2!=0)`
-`numImpares = numImpares+1;`
+if (i%2!=0)
+numImpares = numImpares+1;
+```
 
 ***
 hacer pirämide
