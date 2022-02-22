@@ -7,7 +7,9 @@ práctica en [Code](code.org)
 
 _Java script_ en [Playcode](playcode.io)
 
-#### Ejercicios
+### Ejercicios
+
+#### FOR
 
 ```javascript
 //recorrer del 1 al 10 
