@@ -84,28 +84,25 @@ for (var i= 0; i<3; i++){
     console.log (frutas [i]);
 } 
 ```
-
-
-***
-
-
-`var frutas=['1','2','3'];
+```javascript
+//Recorrer array 
+var frutas=['1','2','3'];
 var max= frutas.length
 for(var i=0;i< max;i++){
     frutas.pop();
 }
-console.log(frutas);`
+console.log(frutas);
 
-
-***
-
-`for (var i=0;i<10;i++){
+```
+```javascript
+//recorrer y uso break cuando se cumpla la condición
+for (var i=0;i<10;i++){
     console.log(i);
     if (i==4){
         break;
     }
-}`
-
+}
+```
 ***
 `var nums=['1','2','3','4','5','6','7','8','9','10'];
 var i=0;
