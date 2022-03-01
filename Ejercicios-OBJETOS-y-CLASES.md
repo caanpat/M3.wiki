@@ -82,7 +82,7 @@ console.log(precioTotal);
 
  // PARA ACCEDER DENTRO DEL OBJETO xxx[I].xxx
 ```  
- 
+ ##### CLASE PARKING Y COCHE
 ```javascript
  
  class Parking{
