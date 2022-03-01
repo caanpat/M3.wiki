@@ -1,3 +1,143 @@
+#### CREACIÓN CLASES
+
+```javascript
+class producto{
+    constructor (nombre,precio){
+        this.nombre=nombre;
+        this.precio=precio;
+    }
+}
+
+var p1= new producto ('pera',10);
+var p2= new producto ('manzana',5);
+```
+
+```javascript
+
+class producto{
+    
+    precio=0;
+    precioIVA=0;
+    nombre="";
+    
+    constructor (nombre,precio){
+        this.nombre=nombre;
+        this.precio=precio;
+    }
+}
+
+var manzana= new producto ('manzana',10);
+var pera= new producto ('pera',5);
+var pollo= new producto ('pollo',6);
+var piña= new producto ('piña',3);
+console.table(pera);
+
+```
+
+```javascript
+
+//crear clase coche y varios objetos. y luego suma total kilometros recorridos(eso fuera de la clase)
+
+class coche{
+    
+    marca="";
+    modelo="";
+    precio=0;
+    km=0;
+    
+    constructor (marca,modelo,precio,km){
+        this.marca=marca;
+        this.modelo=modelo;
+        this.precio=precio;
+        this.km=km;
+    }
+}
+
+var C1= new coche ('Seat','Ibiza',2000,20400);
+var C2= new coche ('Ford','Mondeo',10000,5000);
+var C3= new coche ('Nissan', 'Micra', 1800,30000);
+
+//creamos array para meter todos los objetos
+var coches=[];
+coches.push(C1,C2,C3);
+console.table (coches);
+
+//calcular km forma sencilla
+var kmTotal= C1.km +C2.km+C3.km;
+console.log(kmTotal);
+
+//calcular km 
+var max= coches.length;
+var sumaKm= 0;
+var precioTotal=0;
+
+for (var i=0; i<max;i++){
+    sumaKm += coches[i].km;// sumaKm = sumaKm + coches[i].km;
+    precioTotal+=coches[i].precio;
+} 
+
+console.log (sumaKm)
+console.log(precioTotal);
+   
+
+ // PARA ACCEDER DENTRO DEL OBJETO xxx[I].xxx
+```  
+ 
+```javascript
+ 
+ class Parking{
+    constructor(){
+        this.coches= [];
+        this.kms= 0;
+    }
+    agregarCoche (coche){
+        this.coches.push(coche);
+        this.kms += coche.km; // otra forma de obtener los kms cada vez que agregamos un coche
+    }
+    obtenerKmTotal (){
+        var max= this.coches.length;
+        var suma= 0;
+        for (var i=0; i<max;i++){
+             suma += this.coches[i].km;
+            
+        } 
+        return suma;
+    }
+    obtenerkms(){
+        return this.kms;
+    }
+}
+
+class coche {
+    
+    marca="";
+    modelo="";
+    precio=0;
+    km=0;
+    
+    constructor (marca,modelo,precio,km){
+        this.marca=marca;
+        this.modelo=modelo;
+        this.precio=precio;
+        this.km=km;
+    }
+}
+
+
+var C1= new coche ('Seat','Ibiza',2000,20400);
+var C2= new coche ('Ford','Mondeo',10000,5000);
+var C3= new coche ('Nissan', 'Micra', 1800,30000);
+
+var p1= new Parking();
+p1.agregarCoche(C1);
+p1.agregarCoche(C2);
+p1.agregarCoche(C3);
+
+console.log(p1.obtenerKmTotal());
+console.log(p1.obtenerkms());
+
+```
+
 ##### OBJETO PRODUCTO
 
 ```javascript
