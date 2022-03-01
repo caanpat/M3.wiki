@@ -1,3 +1,62 @@
+##### OBJETO PRODUCTO
+
+```javascript
+//Enunciado: 
+//PRODUCTO
+//   precio:100,
+//   precioIVA:121,
+//   precioDescuento:90,
+//   precioDescuentoIVA: 99,
+    
+//   1 set precio
+//     producto.precio=100  /insertando x numero, debe calcular los diferentes precios
+    
+//  4 get para obtener distintos precios
+    
+var producto={
+    precio:0,
+    precioIVA: 0,
+    precioDescuento: 0,
+    precioDescuentoIVA: 0,
+    
+    get preu(){
+        return this.precio;
+    },
+    
+    get precioconIVA (){
+        return this.precioIVA;
+    },
+    
+    get precioconDescuento(){
+       
+        return this.precioDescuento;
+    },
+    
+    get precioconDescIVA(){
+       
+        return this.precioDescuentoIVA;
+          
+    },
+    
+    set preu (precio){
+        this.precio= precio;
+        this.precioIVA= precio*1.21;
+        this.precioDescuento= this.precio - (this.precio*0.10);
+        this.precioDescuentoIVA= this.precioconDescuento*1.21;
+    },
+    
+}
+
+producto.preu= 100;
+console.log (producto.preu);
+console.log (producto.precioconIVA);
+console.log (producto.precioconDescuento);
+console.log (producto.precioconDescIVA);
+
+```
+
+##### CLASES CARRITO Y PRODUCTO
+
 ```javascript
 //EJERCICIO PARA MARTES 29
 //per eliminar productes podem utilitzar funcions, amb 'identificació' o 'tipus'
