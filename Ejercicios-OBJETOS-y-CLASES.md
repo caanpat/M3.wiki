@@ -1,3 +1,161 @@
+##### CREACIÓN OBJETOS
+```javascript
+var C1={
+    //clave (keys): valor (value)
+    marca:'audi',
+    modelo: 'A4',
+    km: 50.000,
+    cv: 150,
+    descripcion: function(){
+        return this.marca +" "+ this.modelo;
+    },
+
+};
+
+console.log (C1.descripcion());
+C1.km=10.000// podemos cambiar el valor de la clave
+
+```
+```javascript
+// recorrer l'objecte 
+ for ( var x in xxx){
+ console.log (i+ " "+ xxx[i]);
+ }
+ 
+var coche={
+   
+    marca:'audi',
+    modelo: 'A4',
+    km: 50.000,
+    cv: 150,
+    velocidad: 70,
+    anños: 10,
+    precio:9000,
+    descripcion: function(){
+        return this.marca +" "+ this.modelo;
+    },
+    acelerar: function(){
+        this.velocidad+=10;
+    }
+
+};
+
+for (var i in coche){
+    console.log (i + " : "+ coche[i]); // primer indice recorre keys y [i] recorre values
+    }
+    
+    
+//se puede acceder a un método y modificarlo desde fuera
+coche.cv=170
+
+    
+//Palabras reservadas
+
+const keys= Object.keys(coche);
+console.log(keys);
+console.log (Object.keys(coche));
+console.log (Object.values(coche));
+```
+
+##### OBJETO PRODUCTO
+
+```javascript
+//Enunciado: 
+//PRODUCTO
+//   precio:100,
+//   precioIVA:121,
+//   precioDescuento:90,
+//   precioDescuentoIVA: 99,
+    
+//   1 set precio
+//     producto.precio=100  /insertando x numero, debe calcular los diferentes precios
+    
+//  4 get para obtener distintos precios
+    
+var producto={
+    precio:0,
+    precioIVA: 0,
+    precioDescuento: 0,
+    precioDescuentoIVA: 0,
+    
+    get preu(){
+        return this.precio;
+    },
+    
+    get precioconIVA (){
+        return this.precioIVA;
+    },
+    
+    get precioconDescuento(){
+       
+        return this.precioDescuento;
+    },
+    
+    get precioconDescIVA(){
+       
+        return this.precioDescuentoIVA;
+          
+    },
+    
+    set preu (precio){
+        this.precio= precio;
+        this.precioIVA= precio*1.21;
+        this.precioDescuento= this.precio - (this.precio*0.10);
+        this.precioDescuentoIVA= this.precioconDescuento*1.21;
+    },
+    
+}
+
+producto.preu= 100;
+console.log (producto.preu);
+console.log (producto.precioconIVA);
+console.log (producto.precioconDescuento);
+console.log (producto.precioconDescIVA);
+
+```
+##### SET Y GET
+```javascript
+
+ //fuera del objeto get y set se ven como propiedades normales
+ 
+ //A get no se ponen operaciones, eso en SET . get solo obtiene info
+
+var persona= {
+   
+    nombre: '',
+    apellido:'',
+    medidas:{
+    altura: 180,
+    peso:75,
+    },
+    
+    get nombreCompleto(){ //funciona como una propiedad del objeto
+        return this.nombre+ " "+ this.apellido;
+    },
+    set nombreCompleto(nom){
+        var nameSurname=nom.split(" "); //asignamos nombre y apellido y partimos para obtenerlos por separado
+         // '||' lo usamos como if. Es un 'or' . Si no hay escrito algo en ese valor, aparece un espacio o lo que pongamos entre ''.
+        this.nombre= nameSurname[0] || ''; 
+        this.apellido=nameSurname[1] || '';
+       
+    }
+      
+}
+
+persona.nombreCompleto="Oscar Garcia";
+console.log (persona.nombreCompleto); // se llama sin () como si fuera un valor
+
+
+//CONSTRUCTOR Nunca lleva return, método que siempre que hacemos un 'new' pasa los valores
+//se usa instead de set/get
+
+ej:
+
+constructor (nombre, apellido){
+        this.nombre=nombre;
+        this.apellido= apellido;
+```
+
 #### CREACIÓN CLASES
 
 ```javascript
@@ -138,62 +296,7 @@ console.log(p1.obtenerkms());
 
 ```
 
-##### OBJETO PRODUCTO
 
-```javascript
-//Enunciado: 
-//PRODUCTO
-//   precio:100,
-//   precioIVA:121,
-//   precioDescuento:90,
-//   precioDescuentoIVA: 99,
-    
-//   1 set precio
-//     producto.precio=100  /insertando x numero, debe calcular los diferentes precios
-    
-//  4 get para obtener distintos precios
-    
-var producto={
-    precio:0,
-    precioIVA: 0,
-    precioDescuento: 0,
-    precioDescuentoIVA: 0,
-    
-    get preu(){
-        return this.precio;
-    },
-    
-    get precioconIVA (){
-        return this.precioIVA;
-    },
-    
-    get precioconDescuento(){
-       
-        return this.precioDescuento;
-    },
-    
-    get precioconDescIVA(){
-       
-        return this.precioDescuentoIVA;
-          
-    },
-    
-    set preu (precio){
-        this.precio= precio;
-        this.precioIVA= precio*1.21;
-        this.precioDescuento= this.precio - (this.precio*0.10);
-        this.precioDescuentoIVA= this.precioconDescuento*1.21;
-    },
-    
-}
-
-producto.preu= 100;
-console.log (producto.preu);
-console.log (producto.precioconIVA);
-console.log (producto.precioconDescuento);
-console.log (producto.precioconDescIVA);
-
-```
 
 ##### CLASES CARRITO Y PRODUCTO
 
