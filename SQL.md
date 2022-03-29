@@ -109,6 +109,27 @@ select cound(id) from producte; -- cuenta elementos por id que hay
 select count(*) from producte; -- cuenta las filas enteras que hay
 ```
 
+
+en ficheros management studio->>
+```sql
+insert into Producte
+values('Nom2', 'Descripció del producte 2', 100, 4);
+insert into Producte
+values('Nom3', 'Descripció del producte 3', 153, 1);
+insert into Producte
+values('Nom4', 'Descripció del producte 4', 10, 23);
+-- select * form producte;
+```
+
+```sql
+CREATE TABLE Producte(
+	id int PRIMARY KEY IDENTITY,
+	nom nvarchar(50) NOT NULL,
+	descripcio nvarchar(50) NOT NULL, -- string, minimo 50 chrs
+	preu float,
+	stock int
+);
+```
 * Actualizar, modificar datos:
 ```sql
 update producte set preu = 399 where id= 10;
