@@ -83,11 +83,12 @@ from producte
 where (preu <= 60) AND nom='Nom3'; -- esta línea te filtra los valores de preu inferiores a 60
 --select * from producte;
 ```
-* El comando delete nos permite borrar instancias de una tabla:
+* El comando delete nos permite borrar instancias de una tabla.
+* !!!!Recomendación, cuando quieras borrar alguna(s) instancia(s) de una talba, es mejor hacer un select con las condiciones de las instancias que deseas borrar, y después, borrarlo.
 ```sql
 delete from producte where id=3 ;
 ```
-* Recomendación, cuando quieras borrar alguna(s) instancia(s) de una talba, es mejor hacer un select con las condiciones de las instancias que deseas borrar, y después, borrarlo.
+
 
 * select 2+2;
 
@@ -106,4 +107,9 @@ order by preu  asc/desc;
 ```sql
 select cound(id) from producte; -- cuenta elementos por id que hay
 select count(*) from producte; -- cuenta las filas enteras que hay
+```
+
+* Actualizar, modificar datos:
+```sql
+update producte set preu = 399 where id= 10;
 ```
